@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Positioning Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            height: 2000px; /* so you can scroll */
+            padding: 20px;
+        }
+
+        .box {
+            width: 150px;
+            height: 80px;
+            border: 2px solid black;
+            margin: 20px 0;
+            padding: 10px;
+            background-color: lightblue;
+        }
+
+        /* static (default) */
+        .static {
+            position: static;
+        }
+
+        /* relative */
+        .relative {
+            position: relative;
+            top: 20px;
+            left: 20px;
+            background-color: lightgreen;
+        }
+
+        /* absolute */
+        .container {
+            position: relative;
+            border: 2px dashed gray;
+            height: 200px;
+            margin-top: 40px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: lightcoral;
+        }
+
+        /* fixed */
+        .fixed {
+            position: fixed;
+            bottom: 10px;
+            right: 10px;
+            background-color: gold;
+        }
+
+        /* sticky */
+        .sticky {
+            position: sticky;
+            top: 0;
+            background-color: orange;
+            padding: 10px;
+            border: 2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>CSS Positioning Example</h1>
+
+    <div class="box static">
+        Static (default)
+    </div>
+
+    <div class="box relative">
+        Relative
+    </div>
+
+    <div class="container">
+        <p>Container (relative)</p>
+        <div class="box absolute">
+            Absolute
+        </div>
+    </div>
+
+    <div class="sticky">
+        Sticky header (scroll down)
+    </div>
+
+    <div class="box fixed">
+        Fixed box
+    </div>
+
+    <p>Scroll down to see the fixed and sticky elements in action.</p>
+
+</body>
+</html>
